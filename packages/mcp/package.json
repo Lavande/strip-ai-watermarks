@@ -1,0 +1,53 @@
+{
+  "name": "strip-ai-watermarks-mcp",
+  "version": "1.0.0",
+  "description": "Local zero-API-key MCP Server for detecting and stripping invisible Unicode AI watermarks (U+200B, U+202F) and Cyrillic/Greek homoglyphs in Claude, Cursor, Windsurf, and Antigravity.",
+  "license": "MIT",
+  "author": {
+    "name": "InkSonar",
+    "url": "https://inksonar.com"
+  },
+  "homepage": "https://inksonar.com/ai-watermark-detector",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Lavande/strip-ai-watermarks.git",
+    "directory": "packages/mcp"
+  },
+  "bugs": {
+    "url": "https://github.com/Lavande/strip-ai-watermarks/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "ai-watermark",
+    "chatgpt-watermark",
+    "unicode",
+    "zero-width",
+    "homoglyph",
+    "claude",
+    "cursor",
+    "antigravity"
+  ],
+  "type": "module",
+  "bin": {
+    "strip-ai-watermarks-mcp": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "strip-ai-watermarks": "^1.0.0",
+    "zod": "^3.24.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

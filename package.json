@@ -1,0 +1,23 @@
+{
+  "name": "strip-ai-watermarks-monorepo",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace=packages/core && npm run build --workspace=packages/mcp",
+    "typecheck": "npm run typecheck --workspace=packages/core && npm run typecheck --workspace=packages/mcp",
+    "test": "vitest run",
+    "clean": "rm -rf packages/core/dist packages/mcp/dist"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "tsup": "^8.5.0",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

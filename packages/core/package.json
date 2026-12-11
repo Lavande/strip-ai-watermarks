@@ -1,0 +1,59 @@
+{
+  "name": "strip-ai-watermarks",
+  "version": "1.0.0",
+  "description": "Zero-dependency detector, cleaner, and CLI for invisible Unicode AI watermarks (U+200B, U+202F, soft hyphens) and Cyrillic/Greek homoglyphs — emoji-safe and multilingual-safe.",
+  "license": "MIT",
+  "author": {
+    "name": "InkSonar",
+    "url": "https://inksonar.com"
+  },
+  "homepage": "https://inksonar.com/ai-watermark-detector",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Lavande/strip-ai-watermarks.git",
+    "directory": "packages/core"
+  },
+  "bugs": {
+    "url": "https://github.com/Lavande/strip-ai-watermarks/issues"
+  },
+  "keywords": [
+    "ai-watermark",
+    "chatgpt-watermark",
+    "unicode",
+    "zero-width",
+    "homoglyph",
+    "llm",
+    "text-cleaner",
+    "sanitizer",
+    "cli",
+    "ai-detector",
+    "invisible-characters"
+  ],
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "bin": {
+    "strip-ai-watermarks": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {},
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
